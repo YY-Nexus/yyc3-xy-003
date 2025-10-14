@@ -1,0 +1,23 @@
+name: Environment Check
+
+on:
+  push:
+    paths:
+      - .tool-versions
+      - setup.sh
+
+jobs:
+  validate-env:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate .tool-versions
+        run: |
+          grep -E 'java|nodejs|python|redis' .tool-versions || exit 1
+
+      - name: Shell Lint
+        run: |
+          sudo apt install shellcheck
+          shellcheck setup.sh

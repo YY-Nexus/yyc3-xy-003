@@ -1,1 +1,29 @@
+name: NVIDIA Environment Check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/nv-check.yml
+
+jobs:
+  check-nvidia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install NVIDIA tools
+        run: |
+          sudo apt update
+          sudo apt install -y pciutils
+          lspci | grep -i nvidia || echo "⚠️ No NVIDIA GPU detected"
+
+      - name: Check for CUDA support
+        run: |
+          if command -v nvidia-smi > /dev/null; then
+            nvidia-smi
+          else
+            echo "❌ nvidia-smi not available"
+          fi
 

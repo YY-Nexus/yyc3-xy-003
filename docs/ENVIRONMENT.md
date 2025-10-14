@@ -23,3 +23,4 @@ This document explains the purpose and usage of environment variables in the `yy
 ```bash
 cp .env.example .env
 direnv allow
+

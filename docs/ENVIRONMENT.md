@@ -1,18 +1,25 @@
-# Environment Overview
+# 🌿 Environment Configuration Guide
 
-This document describes the rationale and structure behind the yyc3_dev-env repository.
+This document explains the purpose and usage of environment variables in the `yyc3_dev-env` repository.
 
-## Toolchain Philosophy
+## 📦 Environment Files
 
-- **Java**: Temurin LTS for stability
-- **Node.js**: Latest for modern frontend tooling
-- **Python**: Latest for scripting and automation
-- **Redis**: Latest for caching and pub/sub
+- `.env.example`: Template for required environment variables.
+- `.env`: Your actual environment values (excluded from Git).
+- `.envrc`: Used by direnv to auto-load `.env`.
 
-## Usage
+## 🔐 Key Variables
 
-Clone → Run `setup.sh` → Start building.
+| Variable         | Description                          | Example Value                  |
+|------------------|--------------------------------------|--------------------------------|
+| `API_KEY`        | Generic API key for external service | `sk-xxxxxxx`                   |
+| `REDIS_URL`      | Redis connection string              | `redis://localhost:6379`       |
+| `PORT`           | Local server port                    | `3000`                         |
+| `MODEL_PROVIDER` | AI model provider                    | `openai` / `deepseek`          |
+| `ENABLE_CACHE`   | Toggle caching                       | `true` / `false`               |
 
-## Maintenance
+## 🧪 Usage
 
-Update `.tool-versions` and rerun `setup.sh` to sync.
+```bash
+cp .env.example .env
+direnv allow

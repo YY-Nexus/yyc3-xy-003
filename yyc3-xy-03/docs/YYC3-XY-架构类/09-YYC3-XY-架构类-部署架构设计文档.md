@@ -1285,8 +1285,8 @@ export const config = {
 
 ```bash
 # 1. 克隆代码
-git clone https://github.com/yyc3-xy-ai/yyc3-xy-ai.git
-cd yyc3-xy-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 2. 安装依赖
 npm install

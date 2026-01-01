@@ -10,7 +10,7 @@
 
 如果您发现了bug，请：
 
-1. 检查 [Issues](https://github.com/yourusername/xiaoyu-ai/issues) 确认问题尚未被报告
+1. 检查 [Issues](https://github.com/YY-Nexus/yyc3-xy-03/issues) 确认问题尚未被报告
 2. 创建新Issue，包含以下信息：
    - Bug描述
    - 复现步骤
@@ -37,8 +37,8 @@
 #### 2. 克隆到本地
 
 ```bash
-git clone https://github.com/your-username/xiaoyu-ai.git
-cd xiaoyu-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 ```
 
 #### 3. 创建分支

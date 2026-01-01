@@ -186,8 +186,8 @@ YYC³ AI小语系统是专为0-22岁儿童设计的AI教育成长守护平台。
 
 ### 技术支持
 
-- **开发文档**: [GitHub Repository](https://github.com/YYC-Cube/yyc3-xy-ai)
-- **问题报告**: [GitHub Issues](https://github.com/YYC-Cube/yyc3-xy-ai/issues)
+- **开发文档**: [GitHub Repository](https://github.com/YY-Nexus/yyc3-xy-03)
+- **问题报告**: [GitHub Issues](https://github.com/YY-Nexus/yyc3-xy-03/issues)
 - **安全联系**: <security@0379.email>
 
 ### 法规合规
@@ -372,7 +372,7 @@ XX: 两位数字，表示文档类别
 
 如有文档问题或建议，请：
 
-- 提交 [GitHub Issue](https://github.com/yourusername/xiaoyu-ai/issues)
+- 提交 [GitHub Issue](https://github.com/YY-Nexus/yyc3-xy-03/issues)
 - 发送邮件至：<your-email@example.com>
 
 ---

@@ -689,7 +689,7 @@ YYC³ 云枢智能预测与整合学习系统在技术架构、功能实现和�
 - **技术支持**: <support@yyc3.com>
 - **商务合作**: <business@yyc3.com>
 - **官方网站**: <https://yyc3.com>
-- **GitHub仓库**: <https://github.com/yyc3-team>
+- **GitHub仓库**: <https://github.com/YY-Nexus/yyc3-xy-03>
 
 ---
 

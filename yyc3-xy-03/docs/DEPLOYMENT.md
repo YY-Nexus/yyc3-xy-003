@@ -84,8 +84,8 @@ graph TB
 
 ```bash
 # 克隆项目
-git clone https://github.com/yyc3/yyc3-xy-ai.git
-cd yyc3-xy-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 配置环境变量
 cp .env.example .env.local

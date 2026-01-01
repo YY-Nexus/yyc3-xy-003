@@ -11,8 +11,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourusername/xiaoyu-ai.git
-cd xiaoyu-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 ```
 
 ### 2. 安装依赖

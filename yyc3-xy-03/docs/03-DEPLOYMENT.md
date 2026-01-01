@@ -77,8 +77,8 @@ VITE_API_URL=http://your-domain.com/api
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/xiaoyu-ai.git
-cd xiaoyu-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 启动所有服务
 docker-compose up -d
@@ -134,8 +134,8 @@ sudo systemctl enable redis-server
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/xiaoyu-ai.git
-cd xiaoyu-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 安装依赖
 npm install

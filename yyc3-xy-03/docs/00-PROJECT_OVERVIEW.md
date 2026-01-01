@@ -1127,8 +1127,8 @@ npm >= 9.0
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/yourusername/xiaoyu-ai.git
-cd xiaoyu-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 2. 安装依赖
 npm install
@@ -1329,8 +1329,8 @@ npm run dev
 
 ## 📧 联系方式
 
-- **问题反馈**: [GitHub Issues](https://github.com/yourusername/xiaoyu-ai/issues)
-- **功能建议**: [GitHub Discussions](https://github.com/yourusername/xiaoyu-ai/discussions)
+- **问题反馈**: [GitHub Issues](https://github.com/YY-Nexus/yyc3-xy-03/issues)
+- **功能建议**: [GitHub Discussions](https://github.com/YY-Nexus/yyc3-xy-03/discussions)
 - **邮箱**: <your-email@example.com>
 
 ---

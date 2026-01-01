@@ -18,8 +18,8 @@
 1. **Fork项目**
    ```bash
    # 在GitHub上Fork项目到您的个人账户
-   git clone https://github.com/YOUR_USERNAME/yyc3-xy-ai.git
-   cd yyc3-xy-ai
+   git clone https://github.com/YOUR_USERNAME/yyc3-xy-03.git
+   cd yyc3-xy-03
    ```
 
 2. **设置开发环境**
@@ -759,7 +759,7 @@ test.describe('AI Widget', () => {
 如有任何问题，请随时联系我们：
 
 - 📧 Email: admin@0379.email
-- 🌐 项目主页: https://github.com/yyc3/yyc3-xy-ai
+- 🌐 项目主页: https://github.com/YY-Nexus/yyc3-xy-03
 - 💬 官时讨论: [Discord社区链接]
 
 最后更新: 2024-01-01

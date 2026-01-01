@@ -618,7 +618,7 @@ src/
 - **邮箱**：<support@yyc3.ai>
 - **文档**：<https://docs.yyc3.ai>
 - **社区**：<https://community.yyc3.ai>
-- **GitHub**：<https://github.com/yyc3-ai>
+- **GitHub**：<https://github.com/YY-Nexus/yyc3-xy-03>
 
 ---
 

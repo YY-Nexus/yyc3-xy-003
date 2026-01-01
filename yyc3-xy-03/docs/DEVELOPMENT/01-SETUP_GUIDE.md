@@ -149,12 +149,12 @@ cat ~/.ssh/id_ed25519.pub
 #### 1.1 从Git仓库克隆
 ```bash
 # 克隆项目
-git clone https://github.com/YYC-Cube/yyc3-xy-ai.git
-cd yyc3-xy-ai
+git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 
 # 或使用SSH (推荐)
-git clone git@github.com:YYC-Cube/yyc3-xy-ai.git
-cd yyc3-xy-ai
+git clone git@github.com:YY-Nexus/yyc3-xy-03.git
+cd yyc3-xy-03
 ```
 
 ### 2. 依赖安装

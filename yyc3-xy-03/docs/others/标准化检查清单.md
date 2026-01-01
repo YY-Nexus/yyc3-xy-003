@@ -585,7 +585,7 @@ yyc3-user-management
   "author": "YYC³ <admin@0379.email>",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/YYC-Cube/{project-name}.git"
+    "url": "https://github.com/YY-Nexus/{project-name}.git"
   }
 }
 ```

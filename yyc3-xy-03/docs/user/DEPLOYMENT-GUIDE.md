@@ -92,8 +92,8 @@ REDIS_URL=redis://host:port
 
 1. **克隆项目**
    ```bash
-   git clone https://github.com/YYC-Cube/yyc3-xy-ai.git
-   cd yyc3-xy-ai
+   git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+   cd yyc3-xy-03
    ```
 
 2. **配置环境变量**
@@ -162,8 +162,8 @@ docker-compose up -d
 3. **部署应用**
    ```bash
    # 克隆项目
-   git clone https://github.com/YYC-Cube/yyc3-xy-ai.git
-   cd yyc3-xy-ai
+   git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+   cd yyc3-xy-03
 
    # 配置 Nginx
    sudo apt install nginx -y

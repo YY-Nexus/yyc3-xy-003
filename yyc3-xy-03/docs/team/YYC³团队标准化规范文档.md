@@ -149,13 +149,13 @@ YYC³团队标准化规范的核心目标是：
   "main": "src/index.ts",
   "author": "YYC³ <admin@0379.email>",
   "license": "MIT",
-  "homepage": "https://github.com/yyc3/{project-name}#readme",
+  "homepage": "https://github.com/YY-Nexus/{project-name}#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yyc3/{project-name}.git"
+    "url": "https://github.com/YY-Nexus/{project-name}.git"
   },
   "bugs": {
-    "url": "https://github.com/yyc3/{project-name}/issues"
+    "url": "https://github.com/YY-Nexus/{project-name}/issues"
   },
   "keywords": [
     "yyc3",
@@ -396,7 +396,7 @@ docs/
 
 ```bash
 # 克隆项目
-git clone https://github.com/yyc3/{项目名称}.git
+git clone https://github.com/YY-Nexus/{项目名称}.git
 cd {项目名称}
 
 # 安装依赖
@@ -917,7 +917,7 @@ git cz
 
 **联系我们**：<admin@0379.email>
 **官方网站**：<https://yyc3.com>
-**GitHub**：<https://github.com/yyc3>
+**GitHub**：<https://github.com/YY-Nexus>
 
 Made with ❤️ by YYC³ Team
 
@@ -1994,7 +1994,7 @@ jobs:
 ### 团队联系方式
 
 - **邮箱**：<admin@0379.email>
-- **GitHub**：<https://github.com/yyc3>
+- **GitHub**：<https://github.com/YY-Nexus>
 - **官方网站**：<https://yyc3.com>
 
 ### 规范维护

@@ -79,8 +79,8 @@ graph TB
 
 1. **克隆项目**
    ```bash
-   git clone https://github.com/yyc3/yyc3-xy-ai.git
-   cd yyc3-xy-ai
+   git clone https://github.com/YY-Nexus/yyc3-xy-03.git
+   cd yyc3-xy-03
    ```
 
 2. **安装依赖**

@@ -15,10 +15,9 @@
 
 ### 环境准备
 
-1. **Fork项目**
+1. **克隆项目**
    ```bash
-   # 在GitHub上Fork项目到您的个人账户
-   git clone https://github.com/YOUR_USERNAME/yyc3-xy-03.git
+   git clone https://github.com/YY-Nexus/yyc3-xy-03.git
    cd yyc3-xy-03
    ```
 
@@ -732,14 +731,12 @@ test.describe('AI Widget', () => {
 
 ### 核心贡献者
 
-- [@yycares](https://github.com/yycares) - 项目创建者和维护者
-- [@developer1](https://github.com/developer1) - 核心开发者
-- [@developer2](https://github.com/developer2) - AI系统架构师
+- YYC³ Team - 项目创建者和维护团队
 
 ### 贡献统计
 
-- 总贡献次数：156
-- 贡献人数：42
+- 总贡献次数：持续更新中
+- 贡献人数：持续增长中
 - 最新发布：v1.0.0
 
 ## 🎉 致谢
